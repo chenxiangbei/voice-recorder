@@ -1,0 +1,11 @@
+# 运行时生成的文件
+/recordings/
+/config.ini
+
+# 构建/测试临时产物
+*.pdb
+*.obj
+/test-output/
+
+# 旧版 Electron 项目遗留在工作区、无任何引用
+/node_modules/
